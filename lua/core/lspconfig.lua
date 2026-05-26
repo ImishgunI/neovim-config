@@ -181,10 +181,8 @@ vim.lsp.config['rust_analyzer'] = {
   -- Специфичные настройки для работы Cargo и подсказок
   settings = {
     ["rust-analyzer"] = {
-      -- Запуск cargo check при сохранении для поиска ошибок
-      checkOnSave = {
-        command = "clippy", -- Замените на "check", если clippy слишком строгий
-      },
+      check = { command = "clippy" },
+      checkOnSave = true,
       -- Настройка встроенных подсказок типов и аргументов (Inlay Hints)
       inlayHints = {
         bindingModeHints = { enable = true },
