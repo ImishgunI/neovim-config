@@ -9,7 +9,7 @@ return {
               "lua", "vim", "vimdoc", "markdown", "markdown_inline",
               "python", "javascript", "typescript", "vue", "go",
               "rust", "c", "cpp", "dockerfile", "nginx", "yaml",
-              "html", "css", "json", "zsh", "passwd",
+              "html", "css", "json", "zsh", "passwd", "zig",
           }, 
           border = nil, 
           auto_install = true,
