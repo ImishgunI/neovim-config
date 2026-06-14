@@ -6,4 +6,8 @@ vim.keymap.set("n", "<C-b>", builtin.buffers)
 local api = require("nvim-tree.api")
 vim.keymap.set("n", "<leader>e", api.tree.open)
 vim.keymap.set("n", "q", api.tree.close)
-
+vim.api.nvim_create_autocmd('LspAttach', {
+    callback = function(args)
+        vim.keymap.set('n', 'K', vim.lsp.buf.hover, { buffer = args.buf, desc = 'Hover documentation' })
+    end,
+})
