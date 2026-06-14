@@ -59,6 +59,7 @@ vim.lsp.config['clangd'] = {
         "--suggest-missing-includes",
         "--all-scopes-completion",
         "--clang-tidy",
+        "--query-driver=/usr/bin/g++,/usr/bin/gcc,/usr/bin/clang,/usr/bin/clang++",
     },
     filetype = {
         "c", "cpp"
@@ -69,6 +70,7 @@ vim.lsp.config['clangd'] = {
         completeUnimported = true,
     }
 }
+vim.lsp.inlay_hint.enable(true)
 vim.lsp.enable('clangd')
 
 local vue_plugin_path = "/usr/local/lib/node_modules/@vue/language-server"
@@ -216,3 +218,19 @@ vim.lsp.config['pyright'] = {
   },
 }
 vim.lsp.enable('pyright')
+
+vim.lsp.config['zls'] = {
+    cmd = { "zls" },
+    filetypes = { "zig" },
+    root_markers = { "build.zig", ".zig" },
+    settings = {
+        single_file_support = true,
+        enable_snippets = true,
+        semantic_tokens = "full",
+        enable_inlay_hints = true,
+        inlay_hints_show_variable_type_hints = true,
+        inlay_hints_show_parameter_name = true,
+        inlay_hints_show_builtin = true,
+    }
+}
+vim.lsp.enable('zls')
