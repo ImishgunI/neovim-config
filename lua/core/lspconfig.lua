@@ -60,6 +60,7 @@ vim.lsp.config['clangd'] = {
         "--all-scopes-completion",
         "--clang-tidy",
         "--query-driver=/usr/bin/g++,/usr/bin/gcc,/usr/bin/clang,/usr/bin/clang++",
+        "--compile-commands-dir=build",
     },
     filetype = {
         "c", "cpp"
