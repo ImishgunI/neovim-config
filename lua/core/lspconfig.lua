@@ -59,7 +59,7 @@ vim.lsp.config['clangd'] = {
         "--suggest-missing-includes",
         "--all-scopes-completion",
         "--clang-tidy",
-        "--query-driver=/usr/bin/g++,/usr/bin/gcc,/usr/bin/clang,/usr/bin/clang++",
+        "--query-driver=/usr/bin/g++,/usr/bin/gcc,/usr/bin/clang,/usr/bin/clang++,/run/current-system/sw/bin/*,/nix/store/*-gcc-wrapper-*/bin/g++,/nix/store/*-clang-wrapper-*/bin/clang++",
         "--compile-commands-dir=build",
     },
     filetype = {
